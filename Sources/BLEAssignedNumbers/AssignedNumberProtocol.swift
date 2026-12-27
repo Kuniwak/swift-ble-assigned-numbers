@@ -1,7 +1,7 @@
 import Foundation
 
 
-public protocol AssignedNumberProtocol {
+public protocol AssignedNumberProtocol: Sendable {
     var name: String { get }
     var optionalId: String? { get }
     var uuidByte3: UInt8 { get }
