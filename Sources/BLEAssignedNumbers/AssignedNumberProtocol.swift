@@ -17,7 +17,7 @@ public func uuid16Bits(_ uuidByte3: UInt8, _ uuidByte4: UInt8) -> UUID {
 public func uuid32Bits(_ uuidByte1: UInt8, _ uuidByte2: UInt8, _ uuidByte3: UInt8, _ uuidByte4: UInt8) -> UUID {
     return UUID(uuid: (
         uuidByte1,
-        uuidByte1,
+        uuidByte2,
         uuidByte3,
         uuidByte4,
         UInt8(0x00),
